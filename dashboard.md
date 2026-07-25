@@ -71,4 +71,4 @@ Generate Quiz
 - ✅ Chat interface
 - ✅ Summary & Quiz screens
 
-> **Note:** Your prompt mentions **"starting from 21st August 2026"**, but also says you want **50% finished by the 2nd week of August**. Those dates conflict. The schedule above assumes you meant **21st July 2026**, so the timeline reaches the second week of August. If your project actually starts on **21st August**, the milestone dates should be shifted accordingly.
+---

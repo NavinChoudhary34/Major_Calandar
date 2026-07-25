@@ -6,16 +6,7 @@ kanban-plugin: board
 
 ## 📋 Backlog
 
-- [ ] Finalize architecture #AI #Backend
-- [ ] Setup development environments #All
-- [ ] Build PDF Loader #AI
-- [ ] Build Chunking Pipeline #AI
-- [ ] Integrate BGE-M3 Embeddings #AI
-- [ ] Create FAISS Index #AI
-- [ ] Implement Retrieval Pipeline #AI
-- [ ] Integrate Gemma 3n #AI
 - [ ] Setup FastAPI project #Backend
-- [ ] Configure Database #Backend
 - [ ] Implement Authentication #Backend
 - [ ] Build Upload API #Backend
 - [ ] Build Chat API #Backend
@@ -24,11 +15,20 @@ kanban-plugin: board
 - [ ] Design Dashboard #Frontend
 - [ ] Design Chat Interface #Frontend
 - [ ] Design Upload Screen #Frontend
+- [ ] RAG Optimization #AI
 
 
 ## 🚧 In Progress
 
-- [ ] 
+- [ ] Finalize architecture #AI #Backend
+- [ ] Integrate Gemma 3n #AI
+- [ ] Create FAISS Index #AI
+- [ ] Implement Retrieval Pipeline #AI
+- [ ] Build Chunking Pipeline #AI
+- [ ] Build PDF Loader #AI
+- [ ] Setup development environments #All
+- [ ] Integrate BGE-M3 Embeddings #AI
+- [ ] - [ ] Selecting Models
 
 
 ## 👀 Review / Testing
@@ -36,7 +36,6 @@ kanban-plugin: board
 - [ ] End-to-end RAG testing #AI
 - [ ] Backend API testing #Backend
 - [ ] Frontend integration testing #Frontend
-- [ ] Upload PDF workflow #All
 - [ ] AI Chat workflow #All
 
 
@@ -75,13 +74,15 @@ kanban-plugin: board
 
 ## ✅ Done
 
-- [ ] Project setup & GitHub repository #All
+- [x] Upload PDF workflow #All
+- [x] Project setup & GitHub repository #All
+- [x] Configure Database #Backend
 
 
 
 
 %% kanban:settings
 ```
-{"kanban-plugin":"board","show-checkboxes":true,"archive-with-date":true}
+{"kanban-plugin":"board","show-checkboxes":true,"archive-with-date":true,"list-collapse":[null,null,null,null,null,false]}
 ```
 %%

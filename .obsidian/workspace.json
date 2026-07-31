@@ -70,7 +70,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "Files"
@@ -213,9 +215,9 @@
       "obsidian-kanban:Create new board": false
     }
   },
-  "active": "da09820a32c66843",
+  "active": "66cc1f2ae6183568",
   "lastOpenFiles": [
-    "EduEdgeKanban.md",
-    "dashboard.md"
+    "dashboard.md",
+    "EduEdgeKanban.md"
   ]
 }

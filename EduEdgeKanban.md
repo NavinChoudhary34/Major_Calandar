@@ -10,7 +10,6 @@ kanban-plugin: board
 - [ ] Implement Authentication #Backend
 - [ ] Build Upload API #Backend
 - [ ] Build Chat API #Backend
-- [ ] Setup React project #Frontend
 - [ ] Design Login Page #Frontend
 - [ ] Design Dashboard #Frontend
 - [ ] Design Chat Interface #Frontend
@@ -74,6 +73,7 @@ kanban-plugin: board
 
 ## ✅ Done
 
+- [x] Setup Flutter  project #Frontend
 - [x] Upload PDF workflow #All
 - [x] Project setup & GitHub repository #All
 - [x] Configure Database #Backend

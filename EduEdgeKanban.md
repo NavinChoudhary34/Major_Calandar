@@ -10,7 +10,6 @@ kanban-plugin: board
 - [ ] Implement Authentication #Backend
 - [ ] Build Upload API #Backend
 - [ ] Build Chat API #Backend
-- [ ] Design Login Page #Frontend
 - [ ] Design Dashboard #Frontend
 - [ ] Design Chat Interface #Frontend
 - [ ] Design Upload Screen #Frontend
@@ -27,7 +26,6 @@ kanban-plugin: board
 - [ ] Build PDF Loader #AI
 - [ ] Setup development environments #All
 - [ ] Integrate BGE-M3 Embeddings #AI
-- [ ] - [ ] Selecting Models
 
 
 ## 👀 Review / Testing
@@ -73,6 +71,7 @@ kanban-plugin: board
 
 ## ✅ Done
 
+- [x] Design Login Page #Frontend
 - [x] Setup Flutter  project #Frontend
 - [x] Upload PDF workflow #All
 - [x] Project setup & GitHub repository #All
